@@ -1,6 +1,6 @@
-# """ 
-# Eng yaxshi model bu Random Forest regression chiqdi log transform bilan  feature engineering qilganda
-# """
+""" 
+Eng yaxshi model bu Random Forest regression chiqdi log transform bilan  feature engineering qilganda
+"""
 
 import pandas as pd
 df = pd.read_csv(filepath_or_buffer='C:/Users/User/Desktop/AI_Projects/Project002/Data/engineered_data/log_engeneered/log_engineered.csv')
